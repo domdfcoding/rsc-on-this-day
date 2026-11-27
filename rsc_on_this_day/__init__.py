@@ -99,7 +99,7 @@ def get_fact(
 	soup = BeautifulSoup(page.content, "html.parser")
 
 	description_div = soup.find("div", {"class": "description"})
-	header = description_div.previousSibling.previousSibling.get_text().strip()  # type: ignore[union-attr]
+	header = description_div.previous_sibling.previous_sibling.get_text().strip()  # type: ignore[union-attr]
 	body = description_div.get_text().strip()  # type: ignore[union-attr]
 
 	return header, body
