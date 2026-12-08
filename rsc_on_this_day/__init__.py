@@ -52,7 +52,7 @@ __all__ = ["clear_cache", "get_fact", "fact_cache"]
 fact_cache = Cache("rsc_on_this_day")
 
 _base_url = RequestsURL(
-		"https://web.archive.org/web/20190331053029id_/"
+		"https://web.archive.org/web/20190331053029/"
 		"http://www.rsc.org/learn-chemistry/collections/chemistry-calendar/",
 		)
 

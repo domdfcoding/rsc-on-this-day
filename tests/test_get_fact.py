@@ -70,7 +70,7 @@ def test_get_fact(
 
 		@classmethod
 		def today(cls) -> datetime.date:  # type: ignore[override]
-			return datetime.date(2020, 12, 28)
+			return datetime.date(2026, 12, 28)
 
 	monkeypatch.setattr(datetime, "date", MockedDate)
 
